@@ -1,0 +1,38 @@
+# ===========================================
+# NoaReflex Protocol – Academic Edition v1.0
+# GitHub Pages Configuration
+# ===========================================
+
+title: "NoaReflex Protocol – Academic Edition v1.0"
+description: "Conceptual Framework for Layered Creative AI Systems (Non-operational, Academic Only)"
+
+theme: jekyll-theme-minimal
+
+# Enable GitHub Pages features
+markdown: kramdown
+kramdown:
+  input: GFM
+
+# Repository info
+github:
+  is_project_page: true
+
+# Navigation (will appear on the sidebar / top)
+nav:
+  - Home (EN): index.md
+  - About (EN): about.md
+  - Layers (EN): layers.md
+  - Workflow (EN): workflow.md
+  - JSON (EN): json.md
+  - Structure (EN): structure.md
+  - ---
+  - ホーム (JP): index_jp.md
+  - Academic Editionとは: about_jp.md
+  - レイヤー構造: layers_jp.md
+  - ワークフロー: workflow_jp.md
+  - JSONモック: json_jp.md
+  - 構成一覧: structure_jp.md
+
+# Optional Settings
+show_downloads: false
+logo: ""        # (Add logo path here if needed)

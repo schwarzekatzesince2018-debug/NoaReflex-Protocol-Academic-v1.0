@@ -1,0 +1,61 @@
+# ============================================
+# NoaReflex Protocol - Academic Edition v1.0
+# .gitignore (Safe Public Version)
+# ============================================
+
+# OS / editor-specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Cache and temp files
+*.log
+*.tmp
+*.cache
+*.bak
+*.swp
+*.swo
+*.temp
+
+# Python cache (念のため)
+__pycache__/
+*.pyc
+*.pyo
+
+# VSCode / JetBrains / editor folders
+.vscode/
+.idea/
+*.iml
+
+# Build / output folders (将来の拡張に備えて)
+build/
+dist/
+out/
+
+# Release artifacts except designated folder
+# （release/ 以下に置く ZIP は公開用として許可）
+*.zip
+!release/*.zip
+
+# Personal / private working files
+notes_private/
+drafts_private/
+private_*
+secret_*
+
+# Real protocol files that must never be committed
+# （本番版のレイヤーや Persona などが誤って混入しないように）
+persona/
+layers/
+bridge/
+noise/
+stabilizer/
+impact/
+creative/
+archive/
+
+# Anything not intended for Academic Edition
+# （念のため保険として）
+*_internal.*
+*_private.*
+*_confidential.*
